@@ -148,7 +148,7 @@ button:disabled {
   border-radius:6px;
   color:#89948c;
   padding:7px 9px;
-  font-size:10px;
+  font-size:15px;
   font-weight:600
 }
 .filter-tabs button.active {
@@ -190,7 +190,7 @@ button:disabled {
   color:#879188;
   border-radius:99px;
   padding:6px 10px;
-  font-size:10px;
+  font-size:15px;
   font-weight:600
 }
 .category-choice.selected.work {
@@ -311,7 +311,7 @@ button:disabled {
   padding-top:13px;
   border-top:1px solid #f0f2ef;
   color:#98a39a;
-  font-size:10px
+  font-size:15px
 }
 .storage-note span {
   font-size:14px;
@@ -359,13 +359,13 @@ button:disabled {
   color:var(--green)
 }
 .assistant-intro {
-  font-size:11px;
+  font-size:15px;
   color:#869188;
   line-height:1.6;
   margin:15px 0 14px
 }
 .model-label {
-  font-size:8px;
+  font-size:12px;
   letter-spacing:1px;
   font-weight:700;
   color:#a1aaa2;
@@ -379,7 +379,7 @@ button:disabled {
   padding:0 9px;
   color:#536459;
   background:white;
-  font-size:10px;
+  font-size:15px;
   outline:0
 }
 .connection-note {
@@ -404,7 +404,7 @@ button:disabled {
 .suggestion-label {
   display:block;
   color:#a3ada4;
-  font-size:8px;
+  font-size:12px;
   font-weight:700;
   letter-spacing:1px;
   margin-bottom:8px
@@ -432,7 +432,7 @@ button:disabled {
   font-size:13px
 }
 .chat-empty>p {
-  font-size:9px;
+  font-size:15px;
   color:#a0aaa1;
   margin:10px 0 0
 }
@@ -520,7 +520,7 @@ button:disabled {
   outline:0;
   background:transparent;
   color:var(--ink);
-  font-size:10px;
+  font-size:18px;
   line-height:1.5
 }
 .chat-composer textarea::placeholder {
@@ -540,7 +540,7 @@ button:disabled {
 .enter-hint {
   text-align:right;
   color:#a3ada5;
-  font-size:7px;
+  font-size:12px;
   letter-spacing:.4px;
   margin:7px 1px 0
 }
@@ -716,5 +716,58 @@ button:disabled {
 @media(max-width:520px) {
   .theme-toggle {
     top: 26px;
+  }
+}
+
+/* Ajustes para dar más espacio al frontend. */
+.page-shell {
+  max-width: 1720px;
+  padding-right: 32px;
+  padding-left: 32px;
+}
+.workspace {
+  gap: 25px;
+}
+.tasks-panel {
+  min-height: 560px;
+  padding: 30px 32px 22px;
+}
+.assistant-panel {
+  min-height: 560px;
+  padding: 28px;
+}
+.section-heading h2 {
+  font-size: 21px;
+}
+.assistant-heading h2 {
+  font-size: 28px;
+}
+.new-task>input,
+.task-text {
+  font-size: 20px;
+}
+.message p,
+.suggestion {
+  font-size: 15px;
+}
+@media(max-width:850px) {
+  .page-shell {
+    padding-right: 22px;
+    padding-left: 22px;
+  }
+  .tasks-panel,
+  .assistant-panel {
+    min-height: 0;
+    padding: 24px;
+  }
+}
+@media(max-width:520px) {
+  .page-shell {
+    padding-right: 14px;
+    padding-left: 14px;
+  }
+  .tasks-panel,
+  .assistant-panel {
+    padding: 19px 16px;
   }
 }
